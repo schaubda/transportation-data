@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<psExtension xmlns="http://www.powerschool.com"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="http://www.powerschool.com psextension.xsd">
+    <extensionname>U_TCAPS_TRANSPORTATION</extensionname>
+    <extendedTable coreTable="Students" dbTableName="U_TCAPS_TRANSPORTATION"
+                   childName="U_TCAPS_TRANSPORTATION"
+                   comment="">
+        <field name="ActionType" type="String" length="10"/>
+        <field name="DriverName" type="String" length="50"/>
+        <field name="StopDescription" type="String" length="80"/>
+        <field name="RunName" type="String" length="8"/>
+        <field name="StopAddress" type="String" length="80"/>
+        <field name="Days" type="String" length="30"/>
+        <field name="StopTime" type="Integer"/>
+    </extendedTable>
+</psExtension>
