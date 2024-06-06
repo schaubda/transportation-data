@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<psExtension xmlns="http://www.powerschool.com"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="http://www.powerschool.com psextension.xsd">
+    <extensionname>U_TCAPS_Prev_Addresses</extensionname>
+    <extendedTable coreTable="students" dbTableName="U_TCAPS_Prev_Addresses" comment="">
+        <field name="Trans_Program" type="String" length="20"/>
+        <field name="Home_Addr_AMBus" type="Boolean"/>
+        <field name="Home_Addr_PMBus" type="Boolean"/>
+        <field name="Alt1_AMBus" type="Boolean"/>
+        <field name="Alt1_PMBus" type="Boolean"/>
+        <field name="Alt1_Contact_FN" type="String" length="40"/>
+        <field name="Alt1_Contact_LN" type="String" length="40"/>
+        <field name="Alt1_Relation" type="String" length="40"/>
+        <field name="Alt1_Phone" type="String" length="15"/>
+        <field name="Alt1_Address" type="String" length="40"/>
+        <field name="Alt1_City" type="String" length="40"/>
+        <field name="Alt1_State" type="String" length="2"/>
+        <field name="Alt1_Zip" type="String" length="10"/>
+        <field name="Alt2_AMBus" type="Boolean"/>
+        <field name="Alt2_PMBus" type="Boolean"/>
+        <field name="Alt2_Contact_FN" type="String" length="40"/>
+        <field name="Alt2_Contact_LN" type="String" length="40"/>
+        <field name="Alt2_Relation" type="String" length="40"/>
+        <field name="Alt2_Phone" type="String" length="15"/>
+        <field name="Alt2_Address" type="String" length="40"/>
+        <field name="Alt2_City" type="String" length="40"/>
+        <field name="Alt2_State" type="String" length="2"/>
+        <field name="Alt2_Zip" type="String" length="10"/>
+    </extendedTable>
+</psExtension>

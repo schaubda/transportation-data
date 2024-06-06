@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<psExtension xmlns="http://www.powerschool.com"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="http://www.powerschool.com psextension.xsd">
+    <extensionname>U_TCAPS_Prev_Demographics</extensionname>
+    <extendedTable coreTable="students" dbTableName="U_TCAPS_Prev_Demographics" comment="">
+        <field name="First_Name" type="String" length="100"/>
+        <field name="Last_Name" type="String" length="100"/>
+        <field name="SchoolID" type="Integer"/>
+        <field name="Home_Phone" type="String" length="30"/>
+        <field name="Street" type="String" length="60"/>
+        <field name="City" type="String" length="50"/>
+        <field name="Mailing_Street" type="String" length="60"/>
+        <field name="Mailing_City" type="String" length="50"/>
+    </extendedTable>
+</psExtension>
