@@ -3,11 +3,21 @@
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         description="Adds an extended table to store bus route data from Traversa"
         name="TCAPS Transportation Data"
-        version="24.6.1.1"
+        version="24.6.1.2"
         xsi:schemaLocation="http://plugin.powerschool.pearson.com plugin.xsd">
     <publisher name="Traverse City Area Public Schools">
         <contact email="schaubda@tcaps.net"/>
     </publisher>
+    <oauth/>
+    <access_request>
+        <field table="u_tcaps_transportation" field="RunType" access="FullAccess"/>
+        <field table="u_tcaps_transportation" field="ActionType" access="FullAccess"/>
+        <field table="u_tcaps_transportation" field="DriverName" access="FullAccess"/>
+        <field table="u_tcaps_transportation" field="StopDescription" access="FullAccess"/>
+        <field table="u_tcaps_transportation" field="RunName" access="FullAccess"/>
+        <field table="u_tcaps_transportation" field="StopAddress" access="FullAccess"/>
+        <field table="u_tcaps_transportation" field="StopTime" access="FullAccess"/>
+    </access_request>
     <autoinstall required="true">
         <autoenable required="true"/>
         <autoredeploy/>
