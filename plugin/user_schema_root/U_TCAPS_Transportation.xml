@@ -6,12 +6,12 @@
     <extendedTable coreTable="Students" dbTableName="U_TCAPS_TRANSPORTATION"
                    childName="U_TCAPS_TRANSPORTATION"
                    comment="">
+        <field name="RunType" type="String" length="50"/>
         <field name="ActionType" type="String" length="10"/>
         <field name="DriverName" type="String" length="50"/>
         <field name="StopDescription" type="String" length="80"/>
         <field name="RunName" type="String" length="8"/>
         <field name="StopAddress" type="String" length="80"/>
-        <field name="Days" type="String" length="30"/>
         <field name="StopTime" type="Integer"/>
     </extendedTable>
 </psExtension>
