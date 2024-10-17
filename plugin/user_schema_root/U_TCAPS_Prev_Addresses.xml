@@ -12,7 +12,7 @@
         <field name="Alt1_Contact_FN" type="String" length="40"/>
         <field name="Alt1_Contact_LN" type="String" length="40"/>
         <field name="Alt1_Relation" type="String" length="40"/>
-        <field name="Alt1_Phone" type="String" length="15"/>
+        <field name="Alt1_Phone" type="String" length="20"/>
         <field name="Alt1_Address" type="String" length="40"/>
         <field name="Alt1_City" type="String" length="40"/>
         <field name="Alt1_State" type="String" length="2"/>
@@ -22,7 +22,7 @@
         <field name="Alt2_Contact_FN" type="String" length="40"/>
         <field name="Alt2_Contact_LN" type="String" length="40"/>
         <field name="Alt2_Relation" type="String" length="40"/>
-        <field name="Alt2_Phone" type="String" length="15"/>
+        <field name="Alt2_Phone" type="String" length="20"/>
         <field name="Alt2_Address" type="String" length="40"/>
         <field name="Alt2_City" type="String" length="40"/>
         <field name="Alt2_State" type="String" length="2"/>

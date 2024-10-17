@@ -3,7 +3,7 @@
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         description="Adds an extended table to store bus route data from Traversa"
         name="TCAPS Transportation Data"
-        version="24.6.1.4"
+        version="24.10.1.5"
         xsi:schemaLocation="http://plugin.powerschool.pearson.com plugin.xsd">
     <publisher name="Traverse City Area Public Schools">
         <contact email="schaubda@tcaps.net"/>
